@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary = "Generate Sorbet RBIs for ViewComponent slot DSL methods"
   spec.description = "Introspects a ViewComponent's renders_one/renders_many slots and writes an RBI so " \
     "`# typed: true` components can reference their own slot methods without Sorbet errors."
-  spec.homepage = "https://github.com/TandaHQ/view_component-rbi"
+  spec.homepage = "https://github.com/jvnill/view_component-rbi"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.4"
 
